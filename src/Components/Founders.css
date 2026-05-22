@@ -1,0 +1,137 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+/* Light theme colors */
+.light-mode {
+  --bg-color: #ffffff;
+  --text-color: #000000;
+  --subtext-color: #333333;
+}
+
+/* Dark theme colors */
+.dark-mode {
+  --bg-color: #0d0d0d;
+  --text-color: white;
+  --subtext-color: white;
+}
+
+/* Founders section container */
+.founders-section {
+  padding: 120px 10%;
+  background: var(--bg-color);
+  text-align: center;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Container holding both founder cards */
+.founders-container {
+  display: flex;
+  justify-content: center;
+  gap: 300px;
+  margin-bottom: 100px;
+}
+
+.founder-card {
+  text-align: left;
+  max-width: 260px;
+}
+
+/* Circular profile photos */
+.founder-photo {
+  width: 180px;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 50%;
+  display: block;
+  margin-bottom: 24px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  cursor: pointer;
+}
+
+/* Photo zooms in slightly on hover */
+.founder-photo:hover {
+  transform: scale(1.1);
+}
+
+/* Founder name */
+.founder-card h3 {
+  font-size: 26px;
+  font-weight: 500;
+  color: var(--text-color);
+  transition: color 0.3s ease;
+  line-height: 1.5;
+}
+
+/* Founder role/title */
+.founder-card h4 {
+  font-size: 20px;
+  color: var(--subtext-color);
+  margin-bottom: 10px;
+  transition: color 0.3s ease;
+}
+
+/* Founder quote or description */
+.founder-card p {
+  font-size: 18px;
+  font-weight: 200;
+  color: var(--subtext-color);
+  line-height: 1.2;
+  margin-top: 8px;
+  transition: color 0.3s ease;
+}
+
+/* Call-to-action heading with gradient text */
+.cta-heading {
+  font-size: 35px;
+  font-weight: 450;
+  margin-bottom: 60px;
+  background: linear-gradient(90deg, #be5bdc, #4209e0);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Call-to-action button with gradient border */
+.cta-button {
+  display: inline-block;
+  padding: 12px 32px;
+  border-radius: 10px;
+  font-size: 10px;
+  color: var(--text-color);
+  text-decoration: none;
+  border: 2px solid transparent;
+  background: var(--bg-color);
+  background-clip: padding-box;
+  position: relative;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Creates the gradient border effect */
+.cta-button::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  border-radius: 10px;
+  padding: 2px;
+  background: linear-gradient(90deg, #d946ef, #3b82f6);
+  -webkit-mask: linear-gradient(#fff 0 0) content-box, linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  z-index: -1;
+}
+
+.cta-button:hover {
+  background: linear-gradient(90deg, #110a12ef, #0b0c0e18);
+}
+
+/* Customers section styling */
+.customers-section {
+  background-color: var(--bg-color);
+  padding: 4rem 0;
+  position: relative;
+  z-index: 9999;
+  margin-top: 100px;
+  border: 5px solid cyan;
+  transition: background-color 0.3s ease;
+}

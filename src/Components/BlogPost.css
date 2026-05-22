@@ -1,0 +1,115 @@
+/* Gradient header section at the top of blog posts */
+.blogpost-hero {
+  width: 100%;
+  padding: 120px 20px;
+  text-align: center;
+  background: linear-gradient(90deg, #d946ef, #6366f1, #3b82f6);
+  color: white;
+}
+
+.blogpost-hero h1 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: 1px;
+  color: white;
+}
+
+/* Main content container for the blog post */
+.blog-post-container {
+  max-width: 900px;
+  margin: -70px auto 50px; /* Negative margin pulls container up over the hero section */
+  background: var(--card-bg);
+  padding: 40px;
+  border-radius: 22px;
+  box-shadow: 0 12px 30px rgba(0,0,0,0.45);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.blog-post-container h2 {
+  margin-top: 35px;
+  margin-bottom: 12px;
+  font-size: 1.6rem;
+  color: var(--text-color);
+  transition: color 0.3s ease;
+}
+
+.blog-post-container p {
+  line-height: 1.8;
+  color: var(--text-color);
+  opacity: 0.9;
+  margin-bottom: 18px;
+  transition: color 0.3s ease;
+}
+
+/* Styling for images inside blog posts */
+.blog-post-container img {
+  width: 100%;
+  border-radius: 12px;
+  margin: 25px 0;
+  box-shadow: 0px 8px 25px rgba(0,0,0,0.35);
+}
+
+.blog-post-container figcaption {
+  text-align: center;
+  color: var(--text-color);
+  opacity: 0.7;
+  margin-top: 6px;
+  font-style: italic;
+  transition: color 0.3s ease;
+}
+
+/* Mobile responsive styles */
+@media (max-width: 768px) {
+  .blogpost-hero {
+    padding: 90px 15px;
+  }
+  
+  .blogpost-hero h1 {
+    font-size: 2rem;
+  }
+  
+  .blog-post-container {
+    padding: 25px;
+    margin-top: -50px;
+  }
+}
+
+/* Custom class for blog images without rounded corners */
+.blog-image {
+  width: 100%;
+  max-width: 800px;
+  display: block;
+  margin: 25px auto;
+  border-radius: 0 !important;
+  box-shadow: none;
+}
+
+/* Pagination lines for navigating between blog posts */
+.pagination-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 15px;
+  margin: 60px auto 40px;
+  padding: 30px 0;
+}
+
+.pagination-line {
+  width: 50px;
+  height: 4px;
+  background-color: rgba(255, 255, 255, 0.4);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Active line is longer and highlighted with gradient color */
+.pagination-line.active {
+  background-color: #d946ef;
+  width: 70px;
+}
+
+.pagination-line:hover {
+  background-color: rgba(255, 255, 255, 0.7);
+}

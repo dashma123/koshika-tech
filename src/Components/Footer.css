@@ -1,0 +1,291 @@
+@import url('https://fonts.googleapis.com/css2?family=Josefin+Sans:ital,wght@0,100..700;1,100..700&display=swap');
+
+/* Footer section */
+footer {
+  font-family: 'Josefin Sans', sans-serif;
+  width: 100%;
+  background: var(--bg-color);
+  color: var(--text-color);
+  padding: 60px 80px 40px 80px;
+  position: relative;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* Gradient line at the top of footer */
+footer::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(to right, #b154ff, #5d2bff);
+}
+
+/* Gradient line separating footer content from copyright */
+footer::after {
+  content: "";
+  position: absolute;
+  bottom: 90px;
+  left: 0;
+  width: 100%;
+  height: 2px;
+  background: linear-gradient(to right, #b154ff, #5d2bff);
+}
+
+/* Main footer layout with 4 columns */
+.footer-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  margin-top: 40px;
+  margin-bottom: 60px;
+}
+
+/* Company logo and name section */
+.footer-logo {
+  max-width: 250px;
+  order: -10;
+  margin-left: -80px;
+}
+
+.footer-logo img {
+  width: 90px;
+  margin-bottom: 10px;
+}
+
+.footer-logo h2 {
+  font-size: 40px;
+  font-weight: 500;
+  font-family: 'Josefin Sans', sans-serif;
+  line-height: 1.1;
+  color: var(--text-color);
+  transition: color 0.3s ease;
+}
+
+/* Section titles like "Company", "Services", etc. */
+.footer-section h3 {
+  font-size: 26px;
+  margin-bottom: 15px;
+  font-weight: 600;
+  color: var(--text-color);
+  transition: color 0.3s ease;
+  margin-right: -20px;
+  padding-left: 230px;
+}
+
+.footer-section {
+  margin-left: 50px;
+}
+
+/* Footer links */
+.footer-section p {
+  color: var(--text-color);
+  margin: 8px 0;
+  font-size: 20px;
+  cursor: pointer;
+  transition: color 0.3s ease;
+  opacity: 0.8;
+  margin-left: 230px;
+  font-weight: 300;
+  white-space: nowrap;
+}
+
+.footer-section p:hover {
+  font-family: 'Josefin Sans', sans-serif;
+}
+
+/* Bottom section with copyright and back to top button */
+.footer-bottom {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding-top: 25px;
+  transition: border-color 0.3s ease;
+}
+
+.footer-bottom p {
+  color: var(--text-color);
+  font-size: 20px;
+  font-weight: 300;
+  opacity: 0.7;
+  transition: color 0.3s ease;
+  margin-left: -70px;
+}
+
+/* Back to top button with arrow */
+.back-to-top {
+  color: var(--text-color);
+  font-size: 20px;
+  font-weight: 200;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  transition: color 0.3s ease;
+  margin-right: -80px;
+}
+
+.back-to-top span {
+  margin-left: 8px;
+  display: inline-block;
+  border: 2px solid transparent;
+  color: white;
+  border-radius: 50%;
+  padding: 5px 9px;
+  transition: transform 0.3s ease;
+}
+
+/* Arrow moves up on hover */
+.back-to-top:hover span {
+  transform: translateY(-3px);
+}
+
+/* Tablet responsive design */
+@media (max-width: 992px) {
+  footer {
+    padding: 50px 40px 30px 40px;
+  }
+
+  .footer-container {
+    flex-wrap: wrap;
+    gap: 40px;
+    margin-bottom: 50px;
+  }
+
+  .footer-logo {
+    margin-left: 0;
+    width: 100%;
+    max-width: 100%;
+  }
+
+  .footer-section {
+    margin-left: 0;
+    width: calc(33.333% - 27px);
+  }
+
+  .footer-section h3 {
+    padding-left: 0;
+    margin-right: 0;
+    font-size: 22px;
+  }
+
+  .footer-section p {
+    margin-left: 0;
+    font-size: 18px;
+  }
+
+  .footer-bottom {
+    padding-top: 20px;
+  }
+
+  .footer-bottom p {
+    margin-left: 0;
+    font-size: 18px;
+  }
+
+  .back-to-top {
+    margin-right: 0;
+    font-size: 18px;
+  }
+
+  footer::after {
+    bottom: 80px;
+  }
+}
+
+/* Mobile responsive design */
+@media (max-width: 768px) {
+  footer {
+    padding: 40px 30px;
+  }
+
+  .footer-container {
+    flex-direction: column;
+    gap: 30px;
+    margin-bottom: 40px;
+  }
+
+  .footer-logo {
+    text-align: center;
+    max-width: 100%;
+  }
+
+  .footer-logo img {
+    margin: 0 auto 10px;
+    display: block;
+  }
+
+  .footer-section {
+    width: 100%;
+    text-align: center;
+  }
+
+  .footer-section h3 {
+    padding-left: 0;
+    font-size: 22px;
+    margin-bottom: 12px;
+  }
+
+  .footer-section p {
+    margin-left: 0;
+    font-size: 16px;
+    white-space: normal;
+  }
+
+  .footer-bottom {
+    flex-direction: column;
+    gap: 20px;
+    text-align: center;
+    padding-top: 20px;
+  }
+
+  .footer-bottom p {
+    margin-left: 0;
+    font-size: 16px;
+  }
+
+  .back-to-top {
+    margin-right: 0;
+    font-size: 16px;
+  }
+
+  footer::after {
+    bottom: 110px;
+  }
+}
+
+/* Extra small mobile devices */
+@media (max-width: 480px) {
+  footer {
+    padding: 30px 20px;
+  }
+
+  .footer-logo h2 {
+    font-size: 32px;
+  }
+
+  .footer-logo img {
+    width: 70px;
+  }
+
+  .footer-section h3 {
+    font-size: 20px;
+  }
+
+  .footer-section p {
+    font-size: 14px;
+    margin: 6px 0;
+  }
+
+  .footer-bottom p {
+    font-size: 14px;
+  }
+
+  .back-to-top {
+    font-size: 14px;
+  }
+
+  footer::after {
+    bottom: 100px;
+  }
+}

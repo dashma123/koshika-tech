@@ -1,0 +1,115 @@
+/* BLOG SECTION */
+.blog-section {
+  padding: 80px 20px;
+  background-color: transparent;
+  min-height: 50vh;
+}
+
+/* BLOG CARD WITH GRADIENT BORDER */
+.blog-card {
+  max-width: 1400px;
+  margin: 0 auto 40px;
+  padding: 4px; /* Small padding creates space for the border effect */
+  border-radius: 30px;
+  position: relative;
+  overflow: hidden;
+}
+
+/* Creates the colored bottom border line */
+.blog-card::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 5px;
+  background: linear-gradient(90deg, #d946ef, #8b5cf6, #3b82f6);
+  border-bottom-left-radius: 30px;
+  border-bottom-right-radius: 30px;
+}
+
+/* CARD INNER CONTENT */
+.blog-card-inner {
+  background: var(--card-bg, #2a2a2a);
+  border-radius: 28px;
+  padding: 80px;
+  display: grid;
+  grid-template-columns: 1fr 2fr; /* Title takes 1 part, content takes 2 parts */
+  gap: 80px;
+  align-items: center;
+}
+
+.blog-card h3 {
+  color: var(--text-color, #fff);
+  font-size: 56px;
+  font-weight: 400;
+  margin: 0;
+  line-height: 1.1;
+}
+
+.blog-card-content p {
+  color: var(--text-color, #fff);
+  font-size: 25px;
+  font-weight: 400;
+  line-height: 1.5;
+  margin-bottom: 25px;
+  border-bottom: 2px solid rgba(242, 235, 235, 0.901);
+  opacity: 0.95;
+  padding: 15px;
+}
+
+.blog-button {
+  color: #ece7f0;
+  font-size: 18px;
+  font-weight: 600;
+  text-decoration: none;
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  transition: all 0.3s ease;
+}
+
+/* Increases gap on hover for smooth arrow movement effect */
+.blog-button:hover {
+  gap: 15px;
+}
+
+/* STRAIGHT WHITE LINES PAGINATION */
+.blog-lines {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 9px;
+  padding-top: 40px;
+}
+
+.blog-line {
+  width: 20px;
+  height: 3px;
+  background-color: rgba(255, 255, 255, 0.3);
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+/* Active line is slightly shorter and fully white */
+.blog-line.active {
+  width: 15px;
+  background-color: #ffffff;
+}
+
+/* RESPONSIVE */
+@media (max-width: 968px) {
+  .blog-card-inner {
+    grid-template-columns: 1fr; /* Stacks title and content vertically on mobile */
+    gap: 40px;
+    padding: 50px 40px;
+  }
+
+  .blog-card h3 {
+    font-size: 40px;
+  }
+
+  .blog-card-content p {
+    font-size: 16px;
+  }
+}

@@ -1,0 +1,114 @@
+/* Customers section with infinite scrolling logos */
+.customers-section {
+  width: 100%;
+  background-color: var(--bg-color);
+  padding: 4rem 0;
+  overflow: hidden;
+  position: relative;
+  transition: background-color 0.3s ease;
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+}
+
+/* Container for the scrolling logos */
+.logos-container {
+  width: 100%;
+  overflow: hidden;
+  display: flex;
+  justify-content: flex-start;
+  position: relative;
+}
+
+/* Scrolling wrapper that creates the infinite loop effect */
+.logos-scroll {
+  display: flex;
+  gap: 3rem;
+  width: max-content;
+  animation: scroll 40s linear infinite;
+  will-change: transform;
+}
+
+/* Circular container for each logo */
+.logo-circle {
+  flex-shrink: 0;
+  width: 160px;
+  height: 160px;
+  border-radius: 50%;
+  background-color: var(--card-bg);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+  transition: background-color 0.3s ease;
+  border: 0 !important;
+  box-shadow: none !important;
+  outline: 0 !important;
+}
+
+/* Logo images inside circles */
+.logo-circle img {
+  width: 70%;
+  height: 70%;
+  object-fit: contain;
+  filter: grayscale(15%) opacity(0.9);
+  border: 0 !important;
+  outline: 0 !important;
+  box-shadow: none !important;
+  pointer-events: none;
+  user-select: none;
+  -webkit-user-drag: none;
+  -webkit-tap-highlight-color: transparent !important;
+}
+
+/* Special styling for circular logo images */
+.logo-circle img[alt="Coffee"],
+.logo-circle img[alt="Eggnepal"] {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+}
+
+/* Logos with border need to be slightly smaller */
+.logo-circle img[alt="Ayesa"],
+.logo-circle img[alt="Sudhan"] {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  transform: scale(0.75);
+  border-radius: 50%;
+}
+
+/* Animation that moves logos from right to left continuously */
+@keyframes scroll {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Section title with gradient text */
+.customers-title {
+  text-align: center;
+  font-size: 2.5rem;
+  font-weight: 400;
+  margin-top: 5rem;
+  background: linear-gradient(90deg, #c715ff, #5d5cff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Smaller logo circles on tablets */
+@media (max-width: 768px) {
+  .logo-circle {
+    width: 120px;
+    height: 120px;
+  }
+}
+
+/* Even smaller logo circles on mobile phones */
+@media (max-width: 480px) {
+  .logo-circle {
+    width: 100px;
+    height: 100px;
+  }
+}

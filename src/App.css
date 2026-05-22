@@ -1,0 +1,163 @@
+/* Global Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Light Theme Variables (Default) */
+:root {
+  --bg-color: #f5f5f5;
+  --text-color: #000000;
+  --header-bg: #ffffff;
+  --header-shadow: rgba(0, 0, 0, 0.1);
+  --nav-hover-bg: #e5e5e5;
+  --button-bg: #ffffff;
+  --button-border: #7c3aed;
+  --button-text: #7c3aed;
+  --button-hover-bg: #7c3aed;
+  --button-hover-text: #ffffff;
+  --card-bg: #ffffff;
+  --card-shadow: rgba(0, 0, 0, 0.1);
+  --input-bg: #ffffff;
+  --input-border: #cccccc;
+}
+
+/* Dark Theme Variables */
+.dark-theme {
+  --bg-color: #0a0a0a;
+  --text-color: #ffffff;
+  --header-bg: #000000;
+  --header-shadow: rgba(255, 255, 255, 0.1);
+  --nav-hover-bg: #2b2b2b;
+  --button-bg: #1a1a1a;
+  --button-border: #7c3aed;
+  --button-text: #ffffff;
+  --button-hover-bg: #7c3aed;
+  --button-hover-text: #ffffff;
+  --card-bg: #1a1a1a;
+  --card-shadow: rgba(255, 255, 255, 0.05);
+  --input-bg: #1a1a1a;
+  --input-border: #333333;
+}
+
+/* Body styles */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+/* App container */
+.App {
+  min-height: 100vh;
+  background-color: var(--bg-color);
+  color: var(--text-color);
+}
+
+/* Smooth transitions for specific elements only (NOT all elements) */
+body,
+.header,
+.landing-page,
+.hero,
+.services-section,
+.customers-section,
+.logo-circle,
+.about,
+.service-text h4,
+.service-text p,
+.hero-content p,
+.about p,
+button,
+a,
+input,
+textarea,
+select {
+  transition: background-color 0.3s ease, color 0.3s ease, border-color 0.3s ease;
+}
+
+/* General button styles */
+button {
+  background-color: var(--button-bg);
+  color: var(--button-text);
+  border: 2px solid var(--button-border);
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: var(--button-hover-bg);
+  color: var(--button-hover-text);
+}
+
+/* Card styles */
+.card {
+  background-color: var(--card-bg);
+  box-shadow: 0 4px 6px var(--card-shadow);
+  border-radius: 10px;
+  padding: 20px;
+}
+
+/* Input fields */
+input,
+textarea,
+select {
+  background-color: var(--input-bg);
+  color: var(--text-color);
+  border: 1px solid var(--input-border);
+}
+
+input:focus,
+textarea:focus,
+select:focus {
+  outline: none;
+  border-color: #7c3aed;
+}
+
+/* Link styles */
+a {
+  color: var(--text-color);
+  text-decoration: none;
+}
+
+a:hover {
+  color: #7c3aed;
+}
+
+/* Scrollbar styles for dark theme */
+.dark-theme::-webkit-scrollbar {
+  width: 10px;
+}
+
+.dark-theme::-webkit-scrollbar-track {
+  background: #1a1a1a;
+}
+
+.dark-theme::-webkit-scrollbar-thumb {
+  background: #333333;
+  border-radius: 5px;
+}
+
+.dark-theme::-webkit-scrollbar-thumb:hover {
+  background: #555555;
+}
+
+
+
+
+/* Make sure these variables exist in App.css */
+:root {
+  --bg-color: #f5f5f5;
+  --text-color: #000000;
+  --card-bg: #e8e8e8;
+  /* ... other variables */
+}
+
+.dark-theme {
+  --bg-color: #0a0a0a;
+  --text-color: #ffffff;
+  --card-bg: #1a1a1a;
+  /* ... other variables */
+}
+
+
